@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "name": "TubeLocalBread",
+  "identifier": "com.bbsolutions.tube.source",
+  "subtitle": "Personal builds of TubeLocalBread",
+  "sourceURL": "https://bouncybread.github.io/tubelocalbread-releases/source.json",
+  "iconURL": "https://bouncybread.github.io/tubelocalbread-releases/icon.png",
+  "tintColor": "#E53935",
+  "apps": [
+    {
+      "name": "TubeLocalBread",
+      "bundleIdentifier": "com.bbsolutions.tube",
+      "developerName": "Bread",
+      "subtitle": "Ad-free YouTube player with downloads",
+      "localizedDescription": "Personal ad-free YouTube client: Piped/Invidious streams, background audio, downloads, smart downloads and casting.",
+      "iconURL": "https://bouncybread.github.io/tubelocalbread-releases/icon.png",
+      "tintColor": "#E53935",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.112",
+          "buildVersion": "112",
+          "date": "2026-12-16T07:22:50Z",
+          "localizedDescription": "- Remove the hidden slot game (code, 18 MB of music, tests) and clear its saved state at launch\n- Social PiP: pick the right video (in PiP / largest audible), auto PiP only for audible video; Neon review fixes\n- Social tab Picture in Picture: toolbar button (Twitch always, others while audible) + auto PiP on leaving the app\n- Sleep timer: moon button on every web tab stops all playback after 15 min–2 h\n- Twitch: fixes from Neon review",
+          "downloadURL": "https://bouncybread.github.io/tubelocalbread-releases/Tube.ipa?b=112",
+          "size": 4484265,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Find Chromecast devices to cast to, and connect to your self-hosted Piped/Invidious server or diagnostics collector on your network."
+        }
+      }
+    }
+  ],
+  "news": []
+}
