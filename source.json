@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "name": "TubeLocalBread",
+  "identifier": "com.bbsolutions.tube.source",
+  "subtitle": "Personal builds of TubeLocalBread",
+  "sourceURL": "https://bouncybread.github.io/tubelocalbread-releases/source.json",
+  "iconURL": "https://bouncybread.github.io/tubelocalbread-releases/icon.png",
+  "tintColor": "#E53935",
+  "apps": [
+    {
+      "name": "TubeLocalBread",
+      "bundleIdentifier": "com.bbsolutions.tube",
+      "developerName": "Bread",
+      "subtitle": "Ad-free YouTube player with downloads",
+      "localizedDescription": "Personal ad-free YouTube client: Piped/Invidious streams, background audio, downloads, smart downloads and casting.",
+      "iconURL": "https://bouncybread.github.io/tubelocalbread-releases/icon.png",
+      "tintColor": "#E53935",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.117",
+          "buildVersion": "117",
+          "date": "2026-12-21T00:52:43Z",
+          "localizedDescription": "- Twitch hold: Neon review fixes (hold on every pause call, no page-wide gesture release, ignore scrolls and player controls, release on page change or hidden play)\n- Twitch stays paused after another source takes audio, until you press play\n- Notes: auto PiP from an off-window Twitch view (Neon review)\n- Twitch keeps playing when you leave the Social tab or switch site, like YouTube and Music\n- Twitch resume: Neon review fixes (no resume over other apps' audio, stuck-tap only on the player after Twitch's own handler, narrower stuck test)",
+          "downloadURL": "https://bouncybread.github.io/tubelocalbread-releases/Tube.ipa?b=117",
+          "size": 4505144,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Find Chromecast devices to cast to, and connect to your self-hosted Piped/Invidious server or diagnostics collector on your network."
+        }
+      }
+    }
+  ],
+  "news": []
+}
